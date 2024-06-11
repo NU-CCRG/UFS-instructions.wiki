@@ -31,7 +31,6 @@ The Unified Forecast System (UFS) is NOAA’s suite of Earth system models devel
 - Moved to: `/projects/b1045/ufs-weather-model/input_data`
 
 ### What Needs to Go in It?
-- [UFS Weather Model GitHub](https://github.com/ufs-community/ufs-weather-model/tree/develop)
 - NEMS*
 - Test-specific boundary data
 
@@ -71,7 +70,7 @@ I have run the model primarily using the “rt.sh”command. For example, follow
 
 Simulation output lands in the designated run directory. Look for /projects/b1045/ufs-weather-model/run/<user ID>/FV3_RT.
 
-#### Further Avenues:
+## Further Avenues:
 
 - Regional ATM model
   - Regional ATM runs originally worked, but following some library updates, haven’t been functional. This might be worth looking into.
