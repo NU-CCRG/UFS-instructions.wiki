@@ -64,7 +64,7 @@ Scripts for modifying the slurm submission commands are contained in `/projects/
 -d delete run directories that are not used by other tests
 ````
 
-I have run the model primarily using the “rt.sh”command. For example, following the conventions above ./rt.sh -a <user ID> -k -l my_rt.conf.
+I have run the model primarily using the “rt.sh”command. For example, following the conventions above ./rt.sh -a <user ID> -k -l my_rt.conf. This needs to be executed in the `/tests` directory.
 
 ### Output
 
