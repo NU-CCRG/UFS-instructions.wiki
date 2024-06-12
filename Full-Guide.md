@@ -20,6 +20,7 @@ The Unified Forecast System (UFS) is NOAA’s suite of Earth system models devel
 
 ### Where is UFS Code/Support Available?
 - [UFS GitHub](https://github.com/ufs-community/ufs-weather-model/tree/develop)
+- [NOAA EPIC](https://epic.noaa.gov/get-support/)
 
 ## Running the Model
 
