@@ -5,7 +5,7 @@
 ## Introduction
 
 ### What is UFS?
-The Unified Forecast System (UFS) is NOAA’s suite of Earth system models developed with a focus on operational meteorological forecasting. UFS consists of a standalone meteorological model that can be coupled with various components, including air quality models (GOCART and CMAQ), sea ice, land use, and wave models. The model is primarily for NOAA operational forecasts and research but is being adapted for community use, though many components are not easily adaptable for community systems (designated as Level 2-4 systems in NOAA documentation). UFS is divided into “applications,” including the general use weather model (UFS WM) and the short-range forecasting model (UFS SRW). Development and support for UFS is overseen by NOAA’s Earth Prediction Innovation Center (EPIC) division.
+The Unified Forecast System (UFS) is NOAA’s suite of Earth system models developed with a focus on operational meteorological forecasting. UFS consists of a standalone meteorological model that can be coupled with various components, including air quality models (GOCART and CMAQ), sea ice, land use, and wave models. The model is primarily for NOAA operational forecasts and research but is being adapted for community use, though many components are not easily adaptable for community systems (designated as Level 2-4 systems in NOAA documentation). UFS is divided into “applications,” including (at the time of writing) the general use weather model (UFS WM) and the short-range forecasting model (UFS SRW), with more applications actively being developed. Development and support for UFS is overseen by NOAA’s Earth Prediction Innovation Center (EPIC) division.
 
 ### What Modules Have Been Integrated into Quest?
 - **UFS Weather Model**
