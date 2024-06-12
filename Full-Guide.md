@@ -29,10 +29,9 @@ The Unified Forecast System (UFS) is NOAA’s suite of Earth system models devel
 ### Input Directory
 - Currently: `/projects/b1045/jberg/data`
 - Moved to: `/projects/b1045/ufs-weather-model/input_data`
-
-### What Needs to Go in It?
-- NEMS*
-- Test-specific boundary data
+- Needs to include:
+  - NEMS*
+  - Test-specific boundary data
 
 ### Preparing Data
 Pre-processed data is available at NOAA’s AWS data bucket, updated regularly to support runs for various historical periods. The data can be found [here](https://noaa-ufs-regtests-pds.s3.amazonaws.com/index.html).
